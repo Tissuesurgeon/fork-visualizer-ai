@@ -1,0 +1,82 @@
+HTTP/2 302 
+HTTP/2 302 
+date: Tue, 24 Mar 2026 11:45:39 GMT
+date: Tue, 24 Mar 2026 11:45:39 GMT
+content-type: text/html
+content-type: text/html
+location: https://gimaje2wbtl25rvfhzhqtrqeldo3yilmxtvs3vwlkf3w5sqzicoq.arweave.net/MhgEk1YM167GpT5PCcYEWN28IWy86y3Wy1F3bsoZQJ0
+location: https://gimaje2wbtl25rvfhzhqtrqeldo3yilmxtvs3vwlkf3w5sqzicoq.arweave.net/MhgEk1YM167GpT5PCcYEWN28IWy86y3Wy1F3bsoZQJ0
+access-control-allow-origin: *
+access-control-allow-origin: *
+cache-control: max-age=3153600000
+cache-control: max-age=3153600000
+server: CDN77-Turbo
+server: CDN77-Turbo
+access-control-allow-headers: *
+access-control-allow-headers: *
+access-control-allow-methods: GET, POST, HEAD, OPTIONS
+access-control-allow-methods: GET, POST, HEAD, OPTIONS
+x-77-nzt: kVkxz344BvZeKUcLxPrDazhtdvf7qkz3DQ
+x-77-nzt: kVkxz344BvZeKUcLxPrDazhtdvf7qkz3DQ
+x-77-nzt-ray: 039be50d92bbcab06379c26963b20705
+x-77-nzt-ray: 039be50d92bbcab06379c26963b20705
+x-77-pop: singaporeSG
+x-77-pop: singaporeSG
+x-77-cache: MISS
+x-77-cache: MISS
+
+
+HTTP/2 200 
+HTTP/2 200 
+date: Tue, 24 Mar 2026 11:45:51 GMT
+date: Tue, 24 Mar 2026 11:45:51 GMT
+content-type: text/html
+content-type: text/html
+vary: Accept-Encoding
+vary: Accept-Encoding
+access-control-allow-methods: GET, POST, HEAD, OPTIONS
+access-control-allow-methods: GET, POST, HEAD, OPTIONS
+access-control-allow-origin: *
+access-control-allow-origin: *
+access-control-expose-headers: X-ArNS-Resolved-Id, X-ArNS-TTL-Seconds, X-ArNS-Process-Id, X-ArNS-Undername-Limit, X-ArNS-Record-Index
+access-control-expose-headers: X-ArNS-Resolved-Id, X-ArNS-TTL-Seconds, X-ArNS-Process-Id, X-ArNS-Undername-Limit, X-ArNS-Record-Index
+ao-body-key: data
+ao-body-key: data
+ao-types: status="integer"
+ao-types: status="integer"
+app-name: Fork-Lineage-Lite
+app-name: Fork-Lineage-Lite
+app-version: 1.0.0
+app-version: 1.0.0
+code: 4zyoBSWSVM5L0JSqL8rwkD1DC4HgR4qcNzwqOQGwCLA
+code: 4zyoBSWSVM5L0JSqL8rwkD1DC4HgR4qcNzwqOQGwCLA
+code-archive: 4zyoBSWSVM5L0JSqL8rwkD1DC4HgR4qcNzwqOQGwCLA
+code-archive: 4zyoBSWSVM5L0JSqL8rwkD1DC4HgR4qcNzwqOQGwCLA
+content-digest: sha-256=:C/+NC+vvdFrmqPpOVN2mkH1D3kt/Mbc+8OwAaNiANZk=:
+content-digest: sha-256=:C/+NC+vvdFrmqPpOVN2mkH1D3kt/Mbc+8OwAaNiANZk=:
+file-path: index.html
+file-path: index.html
+forked-from: bSpWJvwsHtzoFuJY8u8gCbTZVaLhhcq8lZnjwGwv0LQ
+forked-from: bSpWJvwsHtzoFuJY8u8gCbTZVaLhhcq8lZnjwGwv0LQ
+signature: comm-dszbafwrbll5j66wnpmlbo4h0ihfp58jvj8uz2d1-ne=:NXD9um5dAPnj72NhBupiO9rv1QBm3xzGFSn2W9cpGbI=:, comm-hrnsjvt3yootakazxpf3fd5ntjoon6bnqz5d722murc=:W/3PUty8FZqUoU4pa+Qs0Zb/SBx8bt52s9pD293eMsNn/mi0nSkfGcnqU8WShcEImnMWPvEkHpwA5JCEiqFGrJwiIldv85bYpwy/yXdRMPNkDMq80oNmL3K2yl3Sfi0fpDgsZOtcRA0XISpGJvj0W7isnf9kMjk4uaQqKiGveTOXJuFliOfvRYaTYRbFCC+urUAjqCGyr1OPMY2rA1Frc5VEHWq7WLyV+DMkOi73Vu4pkYJTjkUQEDL4CVp6oMFE3XXstXKQdpJSXCyO5TM6Qa5dm9Sadadv1L66S5MmshwvVnKrYe3tRCL06vJp+AUfSsAhnd2oEBDL8uKGm7yeqlIZuWoi8+/ayZcTRtOlVzEzS9nEnx5ABA5HDe2GR+RlELdibji6/FKbV2x6T7V179+8qb4vzOFVY03FzfkT6KDwLtf2o5X7vGesHBiTHj8GOZu+hDdov0X3QQlyL71L/s7cSyGis4pyIMeqE3kEAn1NUQx7yUq1duTk74ozf1IMix/Vn0KyK6hTzvBVOzjDjoaDPNGBNs2UkgCvw1zKyMasbTpeObDVg4c/7l79v9Hu8nMvB9ZAgRRhgoAtDomd6JUcW3wf4kCyEAxyLCILBWKIKvBedjw3yKar+Gku7oyzH3EKdlwBp2UqHM0d0vjNF3ZJGKNzkHsKtorh8QUeT18=:
+signature: comm-dszbafwrbll5j66wnpmlbo4h0ihfp58jvj8uz2d1-ne=:NXD9um5dAPnj72NhBupiO9rv1QBm3xzGFSn2W9cpGbI=:, comm-hrnsjvt3yootakazxpf3fd5ntjoon6bnqz5d722murc=:W/3PUty8FZqUoU4pa+Qs0Zb/SBx8bt52s9pD293eMsNn/mi0nSkfGcnqU8WShcEImnMWPvEkHpwA5JCEiqFGrJwiIldv85bYpwy/yXdRMPNkDMq80oNmL3K2yl3Sfi0fpDgsZOtcRA0XISpGJvj0W7isnf9kMjk4uaQqKiGveTOXJuFliOfvRYaTYRbFCC+urUAjqCGyr1OPMY2rA1Frc5VEHWq7WLyV+DMkOi73Vu4pkYJTjkUQEDL4CVp6oMFE3XXstXKQdpJSXCyO5TM6Qa5dm9Sadadv1L66S5MmshwvVnKrYe3tRCL06vJp+AUfSsAhnd2oEBDL8uKGm7yeqlIZuWoi8+/ayZcTRtOlVzEzS9nEnx5ABA5HDe2GR+RlELdibji6/FKbV2x6T7V179+8qb4vzOFVY03FzfkT6KDwLtf2o5X7vGesHBiTHj8GOZu+hDdov0X3QQlyL71L/s7cSyGis4pyIMeqE3kEAn1NUQx7yUq1duTk74ozf1IMix/Vn0KyK6hTzvBVOzjDjoaDPNGBNs2UkgCvw1zKyMasbTpeObDVg4c/7l79v9Hu8nMvB9ZAgRRhgoAtDomd6JUcW3wf4kCyEAxyLCILBWKIKvBedjw3yKar+Gku7oyzH3EKdlwBp2UqHM0d0vjNF3ZJGKNzkHsKtorh8QUeT18=:
+signature-input: comm-dszbafwrbll5j66wnpmlbo4h0ihfp58jvj8uz2d1-ne=("ao-body-key" "app-name" "app-version" "code" "code-archive" "content-digest" "content-type" "file-path" "forked-from" "type");alg="hmac-sha256";keyid="constant:ao", comm-hrnsjvt3yootakazxpf3fd5ntjoon6bnqz5d722murc=("ao-body-key" "app-name" "app-version" "code" "code-archive" "content-digest" "content-type" "file-path" "forked-from" "type");alg="ans104@1.0/rsa-pss-sha256";keyid="publickey:yOvJbm1wFuBDV0SWCz4RnepfXMo8ZL5Y6QKMECnXoIaha6bGcJlJpfMuUInhYRHpgxsyo49cGqzNTOB0WZitKfaSEB4kPoF8r2W1KBH-Q8Ihwmssm7F_PLLFzZn8ZAA3IsJMl-pD3zyH7SmjFMRfVETHsa4Qlwp2q0rSplSmekkslVugsjLjxMCKsOAdSHO6wOCk3gMGGlaJghwRCUo9PRrs1bEFOIUw65IIRsmcjn9KiawXWJ26oREKhb7iHFHgP0Gk3CnmEXvoozZZa4zwEExbWb5ueV_Hjgx01gh6R-IY98VEbQyDH9SawPEoOQ8CJZcKYM8TMTFuVOm4FBfdgdLqc152TPYTmBLkvG5nHq1GQozffvkXPWg95ELrW1yhUV7F4fB1fyIfTsj6tUAgaW-Ak_2NML9np23SOg0RTFlQV-TNFzkbW8NldPVgY1sKXa_AmlrZ7cPZCbjGasasCOulHktgWckQL2rRg1iKWCzFoDy4WGZW7Sm0-0JuWW5gqz_MRi2sfhBVywj_b9ERmNsdvFILYNfgWAmEVMZybHotlS2TJqB5rGby4NesRxAKgdsW6ghCqOzmu_U6hptJjxBOPsuvsBer0re3hVKGSMliLggdgsXI-3bnQupfIIVOaA8tKXd6DtGVxkI0Xnann631RfMaoL6mriHSUE2ue5c";bundle="false";original-tags="1:Content-Type:dGV4dC9odG1s, 2:App-Name:Rm9yay1MaW5lYWdlLUxpdGU, 3:App-Version:MS4wLjA, 4:Type:YXBwLWFzc2V0, 5:File-Path:aW5kZXguaHRtbA, 6:code:NHp5b0JTV1NWTTVMMEpTcUw4cndrRDFEQzRIZ1I0cWNOendxT1FHd0NMQQ, 7:Code-Archive:NHp5b0JTV1NWTTVMMEpTcUw4cndrRDFEQzRIZ1I0cWNOendxT1FHd0NMQQ, 8:forked-from:YlNwV0p2d3NIdHpvRnVKWTh1OGdDYlRaVmFMaGhjcThsWm5qd0d3djBMUQ"
+signature-input: comm-dszbafwrbll5j66wnpmlbo4h0ihfp58jvj8uz2d1-ne=("ao-body-key" "app-name" "app-version" "code" "code-archive" "content-digest" "content-type" "file-path" "forked-from" "type");alg="hmac-sha256";keyid="constant:ao", comm-hrnsjvt3yootakazxpf3fd5ntjoon6bnqz5d722murc=("ao-body-key" "app-name" "app-version" "code" "code-archive" "content-digest" "content-type" "file-path" "forked-from" "type");alg="ans104@1.0/rsa-pss-sha256";keyid="publickey:yOvJbm1wFuBDV0SWCz4RnepfXMo8ZL5Y6QKMECnXoIaha6bGcJlJpfMuUInhYRHpgxsyo49cGqzNTOB0WZitKfaSEB4kPoF8r2W1KBH-Q8Ihwmssm7F_PLLFzZn8ZAA3IsJMl-pD3zyH7SmjFMRfVETHsa4Qlwp2q0rSplSmekkslVugsjLjxMCKsOAdSHO6wOCk3gMGGlaJghwRCUo9PRrs1bEFOIUw65IIRsmcjn9KiawXWJ26oREKhb7iHFHgP0Gk3CnmEXvoozZZa4zwEExbWb5ueV_Hjgx01gh6R-IY98VEbQyDH9SawPEoOQ8CJZcKYM8TMTFuVOm4FBfdgdLqc152TPYTmBLkvG5nHq1GQozffvkXPWg95ELrW1yhUV7F4fB1fyIfTsj6tUAgaW-Ak_2NML9np23SOg0RTFlQV-TNFzkbW8NldPVgY1sKXa_AmlrZ7cPZCbjGasasCOulHktgWckQL2rRg1iKWCzFoDy4WGZW7Sm0-0JuWW5gqz_MRi2sfhBVywj_b9ERmNsdvFILYNfgWAmEVMZybHotlS2TJqB5rGby4NesRxAKgdsW6ghCqOzmu_U6hptJjxBOPsuvsBer0re3hVKGSMliLggdgsXI-3bnQupfIIVOaA8tKXd6DtGVxkI0Xnann631RfMaoL6mriHSUE2ue5c";bundle="false";original-tags="1:Content-Type:dGV4dC9odG1s, 2:App-Name:Rm9yay1MaW5lYWdlLUxpdGU, 3:App-Version:MS4wLjA, 4:Type:YXBwLWFzc2V0, 5:File-Path:aW5kZXguaHRtbA, 6:code:NHp5b0JTV1NWTTVMMEpTcUw4cndrRDFEQzRIZ1I0cWNOendxT1FHd0NMQQ, 7:Code-Archive:NHp5b0JTV1NWTTVMMEpTcUw4cndrRDFEQzRIZ1I0cWNOendxT1FHd0NMQQ, 8:forked-from:YlNwV0p2d3NIdHpvRnVKWTh1OGdDYlRaVmFMaGhjcThsWm5qd0d3djBMUQ"
+status: 200
+status: 200
+type: app-asset
+type: app-asset
+x-77-nzt: lAGu1ZQ6wApZ0zx4eT6BGqmCXpNYl9fmjaPA/RdhTh5YXGjLVtM1GYpboNwmU+ijV63aeV0
+x-77-nzt: lAGu1ZQ6wApZ0zx4eT6BGqmCXpNYl9fmjaPA/RdhTh5YXGjLVtM1GYpboNwmU+ijV63aeV0
+x-77-nzt-ray: e91f293305fe94208879c269cf5cb523
+x-77-nzt-ray: e91f293305fe94208879c269cf5cb523
+x-77-cache: MISS
+x-77-cache: MISS
+server: CDN77-Turbo
+server: CDN77-Turbo
+access-control-allow-headers: *
+access-control-allow-headers: *
+x-77-pop: tokyoJP
+x-77-pop: tokyoJP
+
+

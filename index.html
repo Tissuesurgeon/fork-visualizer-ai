@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fork Visualizer AI</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://unpkg.com/3d-force-graph"></script>
+  </head>
+  <body>
+    <div id="graph-3d"></div>
+
+    <aside id="side-panel" class="side-panel" aria-hidden="true">
+      <button id="panel-close" type="button" class="panel-close" aria-label="Close panel">&times;</button>
+      <div id="panel-content" class="panel-content"></div>
+    </aside>
+
+    <div id="graph-legend" class="graph-legend" aria-label="Graph legend">
+      <div class="legend-title">Legend</div>
+      <div class="legend-row"><span class="legend-dot legend-root"></span> Root manifest</div>
+      <div class="legend-row"><span class="legend-dot legend-trend"></span> Trending / hot</div>
+      <div class="legend-row"><span class="legend-dot legend-normal"></span> Other forks</div>
+    </div>
+
+    <main class="app-shell">
+      <div id="loading-overlay"></div>
+      <header class="topbar">
+        <div>
+          <h1><span class="tron-title">Fork Visualizer AI</span><span class="cursor">_</span></h1>
+          <p class="tagline">AI-powered insights</p>
+        </div>
+      </header>
+
+      <section class="panel">
+        <label for="root-id">Root Manifest Tx ID</label>
+        <input id="root-id" value="bSpWJvwsHtzoFuJY8u8gCbTZVaLhhcq8lZnjwGwv0LQ" placeholder="43-char Arweave transaction ID" />
+        <div class="row">
+          <button id="load-btn" type="button">Load Lineage</button>
+          <span id="stats">Nodes: 0</span>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

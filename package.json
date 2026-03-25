@@ -1,0 +1,20 @@
+{
+  "name": "fork-visualizer-ai",
+  "version": "1.1.0",
+  "description": "Fork Visualizer AI — Arweave lineage with AI-style insights",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "deploy": "node scripts/deploy.mjs --app-name=Fork-Visualizer-AI --app-version=1.1.0",
+    "wallet:new": "node scripts/generate-wallet.mjs",
+    "deploy:ship": "npm run build && npm run deploy --",
+    "deploy:up": "npm run build && node scripts/deploy-up.mjs --app-name=Fork-Visualizer-AI --app-version=1.1.0",
+    "preview": "npx serve dist",
+    "start": "npm run build && npx serve dist"
+  },
+  "dependencies": {
+    "arweave": "^1.15.7",
+    "mime-types": "^3.0.2",
+    "arbundles": "^0.11.2"
+  }
+}
