@@ -20,3 +20,9 @@ Fork of **Fork Lineage Lite** with deterministic “AI-style” insights on Arwe
 ## Lineage
 
 Parent app TX: `MhgEk1YM167GpT5PCcYEWN28IWy86y3Wy1F3bsoZQJ0` (recorded in `data/fork-origin.json`).
+
+## Deployed build (example)
+
+- **App URL:** https://arweave.net/FaZKEeJcH_JWT44Bbfhrw74VNbKFdhSlE92jylAarKc/
+- **Code archive:** https://arweave.net/aBaNMp-ryI6MJsgB833_lN39LVxD2UboY_RhehSvHOM  
+- Tags include `forked-from: MhgEk1YM167GpT5PCcYEWN28IWy86y3Wy1F3bsoZQJ0` and `App-Name: Fork-Visualizer-AI`.
